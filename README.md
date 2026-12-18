@@ -1,9 +1,13 @@
 # Proofline ADA Title II PDF Accessibility MCP
 
+[![Proofline ADA Title II PDF Accessibility MCP connector](https://glama.ai/mcp/connectors/io.github.proofline-software/proofline-ada-pdf/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.proofline-software/proofline-ada-pdf)
+
 Hosted Streamable HTTP Model Context Protocol (MCP) server for automated DOJ ADA Title II (WCAG 2.1 AA / PDF/UA) PDF accessibility inspection, single-page municipal link scanning, and DOJ 28 CFR §35.201(a) remediation triage.
 
 - **MCP Endpoint (Streamable HTTP):** `https://mcp.prooflinesoftware.com/mcp`
 - **Homepage & API Keys:** https://mcp.prooflinesoftware.com
+- **Glama Connector:** https://glama.ai/mcp/connectors/io.github.proofline-software/proofline-ada-pdf
+- **MCPTry Listing:** https://mcptry.com/servers/io.github.proofline-software/proofline-ada-pdf
 - **Companion Apify Store Actor (Full-Domain Crawls):** https://apify.com/proofline_software/ada-pdf-accessibility-scanner
 - **Companion HTML Converter:** https://title2.prooflinesoftware.com
 
